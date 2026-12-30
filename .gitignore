@@ -1,0 +1,5 @@
+# Only public keys belong here
+*
+!.gitignore
+!README.md
+!*.pub
