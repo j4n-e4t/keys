@@ -2,4 +2,6 @@
 *
 !.gitignore
 !README.md
-!*.pub
+!keys/
+!keys/**/
+!keys/**/*.pub
